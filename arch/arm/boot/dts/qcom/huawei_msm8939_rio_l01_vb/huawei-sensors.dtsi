@@ -26,6 +26,8 @@
 		};
 	};
 
+
+
 	ak8789_int_pin {
 		qcom,pins = <&gp 69>;
 		qcom,num-grp-pins = <1>;
@@ -201,6 +203,8 @@
 		st,axis-map-bottom=<1>;
 		st,g-range = <2>;
 
+
+
 		st,negate-x;
 		st,negate-y;
 		st,i2c-scl-gpio = <&msm_gpio 7 0x0>;
@@ -210,6 +214,7 @@
 	Rohm@1f {
 		compatible = "kionix,kx023";
 		reg = <0x1f>;
+
 
 		vdd-supply = <&pm8916_l17>;
 		vddio-supply = <&pm8916_l6>;

@@ -95,6 +95,7 @@
 	};
 };
 
+
 &cci {
 	actuator0: qcom,actuator@0 {
 		cell-index = <0>;
@@ -110,6 +111,7 @@
 		compatible = "qcom,ois";
 		qcom,cci-master = <0>;
 	};
+
 
 	qcom,camera@0 {
 		cell-index = <0>;

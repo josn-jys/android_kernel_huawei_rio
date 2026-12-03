@@ -1,3 +1,4 @@
+
 /*                                      Regulations
 1.The "DTSxxx" just be allowed to  add at the begin and the tail.
 2.The dtsi files which belong to a group need to be put together,and will be separated by remarks.
@@ -15,6 +16,7 @@
 /*belong to the component group, according to the order of i2c lcd tp camera sensors compass tricolors vibrator end*/
 
 /*belong to the wireless component group, according to the order of wifi bt fm audio begin*/
+#include "huawei-wifi.dtsi"
 #include "huawei-bt.dtsi"
 #include "huawei-audio.dtsi"
 /*belong to the wireless component group, according to the order of wifi bt fm audio end*/

@@ -17,6 +17,8 @@
 	};
 };
 
+
+
 &soc {
 	i2c@78b6000{
 		fairchild_fsa9686: fsa9686@26 {

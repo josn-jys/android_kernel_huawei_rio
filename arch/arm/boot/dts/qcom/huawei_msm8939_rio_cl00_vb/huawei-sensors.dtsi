@@ -26,6 +26,8 @@
 		};
 	};
 
+
+
 	ak8789_int_pin {
 		qcom,pins = <&gp 69>;
 		qcom,num-grp-pins = <1>;
